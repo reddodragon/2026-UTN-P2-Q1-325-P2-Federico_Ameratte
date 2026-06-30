@@ -5,8 +5,8 @@ public class Socio extends Persona {
     
     private String email;
     
-    public Socio(String nombre, String apellido, String dni, String email){
-        super(nombre, apellido, dni);
+    public Socio(String dni, String nombre, String apellido, String email){
+        super(dni, nombre, apellido);
         this.email = email;
     }
     

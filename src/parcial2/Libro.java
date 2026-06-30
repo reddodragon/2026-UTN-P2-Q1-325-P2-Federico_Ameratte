@@ -41,8 +41,17 @@ public class Libro implements Serializable {
         return disponible;
     }
     
+    public void setDisponible(boolean disponible) {
+        this.disponible = disponible;
+    }
+    
+    
     public int getCantiddadPrestamos(){
         return cantidadPrestamo;
+    }
+    
+    public void incremetarCantidadPrestamos(){
+        this.cantidadPrestamo++;
     }
     
     @Override
